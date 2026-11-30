@@ -10,3 +10,5 @@ for (const path of [
   ]) {
   await cp(path, `dist/${path}`, { recursive: true });
 }
+
+await cp("about", "dist/", { recursive: true });
