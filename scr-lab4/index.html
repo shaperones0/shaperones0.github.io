@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Список для чтения</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main id="content">
+    <h1>Список для чтения</h1>
+
+    <form id="form-book">
+      <label for="text-title">Название книги</label>
+      <div class="book-input">
+        <input id="text-title" type="text" placeholder="Название" autocomplete="off">
+        <button type="submit">Добавить</button>
+      </div>
+      <p id="input-error" role="alert"></p>
+    </form>
+
+    <div id="book-filters" role="group">
+      <button type="button" value="all" class="active">Все</button>
+      <button type="button" value="to-read">К прочтению</button>
+      <button type="button" value="read">Прочитано</button>
+    </div>
+
+    <p id="storage-warnings" role="alert"></p>
+    <ul id="list-books"></ul>
+    <p id="empty-list" role="status"></p>
+  </main>
+
+  <template id="tmp-book">
+    <li class="book">
+      <label class="book-label">
+        <input type="checkbox" class="book-read">
+        <span class="book-title"></span>
+      </label>
+      <button type="button" class="book-delete">Удалить</button>
+    </li>
+  </template>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

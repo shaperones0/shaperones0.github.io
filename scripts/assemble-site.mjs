@@ -7,6 +7,7 @@ for (const path of [
     "vscode-install",
     "scr-lab3",
     "scr-lab3b",
+    "scr-lab4",
     "prep-col2",
   ]) {
   await cp(path, `dist/${path}`, { recursive: true });
