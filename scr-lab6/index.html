@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Доска комментариев</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main id="content">
+    <h1>Доска комментариев</h1>
+
+    <form id="form-comment">
+      <label for="text-name">Имя</label>
+      <input id="text-name" type="text" autocomplete="name" aria-describedby="name-hint form-error">
+      <small id="name-hint">2-30 символов</small>
+
+      <label for="text-comment">Комментарий</label>
+      <textarea id="text-comment" rows="4" aria-describedby="comment-hint form-error"></textarea>
+      <small id="comment-hint">1-200 символов</small>
+
+      <p id="form-error" role="alert"></p>
+      <button type="submit">Добавить</button>
+    </form>
+
+    <p id="comment-count" role="status">Всего комментариев: 0</p>
+    <ol id="list-comments"></ol>
+  </main>
+
+  <template id="tmp-comment">
+    <li class="comment">
+      <div class="comment-header">
+        <h2 class="comment-name"></h2>
+        <button type="button" class="comment-delete">Удалить</button>
+      </div>
+      <p class="comment-text"></p>
+    </li>
+  </template>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

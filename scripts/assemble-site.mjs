@@ -9,6 +9,7 @@ for (const path of [
     "scr-lab3b",
     "scr-lab4",
     "scr-lab5",
+    "scr-lab6",
     "prep-col2",
   ]) {
   await cp(path, `dist/${path}`, { recursive: true });

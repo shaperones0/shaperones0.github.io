@@ -1,0 +1,121 @@
+:root {
+    --background-body: #f7f7f7;
+    --background: #e2e2e2;
+    --border: #bbb;
+    --text-main: #333;
+    --text-muted: #6a6a6a;
+    --focus: #7aa3fc;
+    --error: #9c2929;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    background-color: var(--background-body);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+#content {
+    max-width: min(90%, 700px);
+    margin: 3rem auto;
+}
+
+h1 {
+    margin: 0 0 1rem;
+}
+
+label, small {
+    display: block;
+}
+
+small {
+    color: var(--text-muted);
+    margin-bottom: 0.75rem;
+}
+
+input, textarea, button {
+    font: inherit;
+    color: inherit;
+    padding: 0.55rem;
+    border: 2px solid transparent;
+    border-radius: 0.5rem;
+}
+
+input, textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: var(--background);
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    border-color: var(--border);
+    background-color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #eee;
+}
+
+input:focus-visible, textarea:focus-visible, button:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+}
+
+[aria-invalid="true"] {
+    border-color: var(--error);
+}
+
+#form-error {
+    margin: 0 0 0.75rem;
+    color: var(--error);
+}
+
+#form-error:empty {
+    margin: 0;
+}
+
+#comment-count {
+    margin-top: 1.5rem;
+    font-weight: bold;
+}
+
+#list-comments {
+    padding-left: 1.75rem;
+}
+
+.comment {
+    margin-bottom: 0.75rem;
+    padding: 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background-color: white;
+    overflow-wrap: anywhere;
+}
+
+.comment::marker {
+    color: var(--text-muted);
+}
+
+.comment-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.comment-name {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.comment-text {
+    margin: 0.5rem 0 0;
+    white-space: pre-wrap;
+}
