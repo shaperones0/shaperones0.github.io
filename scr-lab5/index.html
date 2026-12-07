@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог товаров</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main id="content">
+    <h1>Каталог товаров</h1>
+
+    <div id="catalog-filters">
+      <label for="text-search">
+        Поиск по названию
+        <input id="text-search" type="search" placeholder="Название товара" autocomplete="off">
+      </label>
+      <label for="select-category">
+        Категория
+        <select id="select-category">
+          <option value="">Все</option>
+        </select>
+      </label>
+      <label for="select-sort">
+        Сортировка по цене
+        <select id="select-sort">
+          <option value="asc">По возрастанию</option>
+          <option value="desc">По убыванию</option>
+        </select>
+      </label>
+    </div>
+
+    <div id="div-products"></div>
+    <p id="empty-products" role="status"></p>
+  </main>
+
+  <template id="tmp-product">
+    <article class="product">
+      <h2 class="product-name"></h2>
+      <p class="product-category"></p>
+      <p class="product-price"></p>
+    </article>
+  </template>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

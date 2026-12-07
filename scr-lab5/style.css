@@ -1,0 +1,88 @@
+:root {
+    --background-body: #f7f7f7;
+    --background: #e2e2e2;
+    --border: #bbb;
+    --text-main: #333;
+    --text-muted: #6a6a6a;
+    --focus: #7aa3fc;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    background-color: var(--background-body);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+#content {
+    max-width: min(90%, 1000px);
+    margin: 3rem auto;
+}
+
+h1 {
+    margin: 0 0 1rem;
+}
+
+#catalog-filters, #div-products {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+}
+
+#catalog-filters {
+    margin-bottom: 1.5rem;
+}
+
+input, select {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.55rem;
+    margin-top: 0.25rem;
+    border: 2px solid transparent;
+    border-radius: 0.5rem;
+    background-color: var(--background);
+    color: inherit;
+    font: inherit;
+}
+
+select {
+    cursor: pointer;
+}
+
+input::placeholder, .product-category, #empty-products {
+    color: var(--text-muted);
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--focus);
+}
+
+.product {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background-color: white;
+}
+
+.product-name {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.product-category {
+    margin: 0.25rem 0 0.75rem;
+}
+
+.product-price {
+    margin: auto 0 0;
+    font-weight: bold;
+}
+
+#empty-products:empty {
+    margin: 0;
+}
